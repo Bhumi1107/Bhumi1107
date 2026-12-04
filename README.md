@@ -8,7 +8,7 @@ Open to internships, open-source contributions and technical collaborations.
 
 ## Featured projects
 
-Explore these browser-based portfolio projects through their demos, source code and documentation.
+Explore these portfolio projects through their demos, source code and documentation.
 
 ### DataProof Lab
 
@@ -32,6 +32,18 @@ How does one appointment change a department’s workload? Add a fictional visit
 
 [Open the demo](https://bhumi1107.github.io/Hospital-Management-/) · [Read the code](https://github.com/Bhumi1107/Hospital-Management-)
 
+### ShiftWatch
+
+Compare baseline and current CSV datasets using empirical KS distance, missing rates and numerical summaries. The browser dashboard shows feature-level cumulative distribution graphs; a Python CLI supports single-column comparisons.
+
+[Repository and local demo instructions](https://github.com/Bhumi1107/ShiftWatch)
+
+### TransitPulse
+
+Explore route reliability using fictional trip data. Compare completed-trip punctuality and scheduled-trip cancellations, filter routes, and adjust the on-time threshold. The Python CLI uses SQLite; the browser dashboard uses JavaScript.
+
+[Repository and local demo instructions](https://github.com/Bhumi1107/TransitPulse)
+
 ## What I work with
 
 | Area | Project evidence |
@@ -39,6 +51,8 @@ How does one appointment change a department’s workload? Add a fictional visit
 | Data science | CSV profiling, completeness, duplicate detection, statistical summaries and cleaning previews in DataProof Lab |
 | Machine learning | Multinomial Naive Bayes, TF-IDF similarity and feedback-driven learning in RepoSense AI |
 | Software development | HTML, CSS, JavaScript, browser storage and relational data modeling in CareFlow Studio |
+| Statistical monitoring | Empirical KS distance and distribution comparison in ShiftWatch |
+| SQL analytics | Grouped reliability measures, conditional aggregation and null handling in TransitPulse |
 | Testing and documentation | Node.js tests, quality checks, architecture notes and documented limitations in DataProof Lab |
 
 ## Learning and experiments
@@ -48,7 +62,7 @@ How does one appointment change a department’s workload? Add a fictional visit
 
 ## Next steps
 
-- Evaluate RepoSense AI against a held-out issue dataset and document the results.
+- Extend RepoSense AI's documented synthetic evaluation with independent examples and error analysis.
 - Extend DataProof Lab with reproducible data-quality examples and test cases.
 - Strengthen my Python, SQL and machine-learning foundations through practical experiments.
 
